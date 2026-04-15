@@ -1,0 +1,16 @@
+Modellizzare la struttura di una tabella per memorizzare tutti i dati riguardanti 
+delle auto usate messe in vendita da un concessionario
+
+Nome TAB: Auto usate
+
+- MODEL                 - VARCHAR(50)   - NOTNULL
+- BODY TYPE             - VARCHAR(20)   - NOTNULL, DEFAULT(UNKNOWN)
+- FUEL TYPE             - VARCHAR(30)   - NOTNULL, DEFAULT(UNKNOWN)
+- FIRST REGISTRATION    - DATE          - NOTNULL, DEFAULT(UNKNOWN)
+- PRICE                 - VARCHAR(6)    - NOTNULL
+- KM                    - VARCHAR(7)    - NOTNULL, DEFAULT(UNKNOWN)
+- POWER                 - VARCHAR(6)    - NOTNULL, DEFAULT(UNKNOWN)
+- GEAR                  - VARCHAR(15)   - NOTNULL, DEFAULT(UNKNOWN)
+- NUMBER OF DOORS       - CHAR (1)      - NOTNULL
+- NUMBER OF SEATS       - VARCHAR(2)    - NOTNULL
+- OPTIONAL EQUIPMENT    - TEXT
